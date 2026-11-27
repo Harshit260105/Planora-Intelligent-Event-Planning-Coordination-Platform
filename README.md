@@ -1,0 +1,1 @@
+# Planora-Intelligent-Event-Planning-Coordination-Platform
